@@ -1,0 +1,110 @@
+{
+  "RC": {
+    "id": "RC",
+    "title": "**Formulaire de candidature de la RENJU**",
+    "description": "**Fait ta candidature pour rejoindre la RENJU**",
+    "channel_id": 1445877349017976853,
+    "button_label": "Remplir le formulaire",
+    "button_emoji": "📝",
+    "fields": [
+      {
+        "label": "Quel est votre pseudo discord ?",
+        "required": true,
+        "long": false,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Ton pseudo ig ?",
+        "required": true,
+        "long": false,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Présentation IRL ! ( confidentialité ! )",
+        "required": true,
+        "long": true,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Quel est votre âge ?",
+        "required": true,
+        "long": false,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Quels sont vos défauts IRL ? ( 125  caractère  minimum ! )",
+        "required": true,
+        "long": true,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Quels sont vos qualités IRL ? (125  caractère minimum ! )",
+        "required": true,
+        "long": false,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Présentation En Jeux :",
+        "required": true,
+        "long": true,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Dans qu'elle domaine êtes-vous le plus à l'aise en jeux ?",
+        "required": true,
+        "long": true,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Quel est votre temps de jeu consacré  par semaine sur Paladium ?",
+        "required": true,
+        "long": true,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Avez-vous des palmarès ? ( Des exploits sur le jeux )",
+        "required": true,
+        "long": false,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Pourquoi RENJU et pas une autre ? ( 125  caractère minimums )",
+        "required": true,
+        "long": true,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Avez-vous déjà été dans des factions . Si oui lesquels ? Pourquoi les avoir quitter ?",
+        "required": true,
+        "long": true,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Qui vous a dirigé vers le recrutement de la Nebuleuse ?",
+        "required": false,
+        "long": false,
+        "placeholder": "",
+        "max_length": 1024
+      },
+      {
+        "label": "Un mot pour la fin ?",
+        "required": false,
+        "long": false,
+        "placeholder": "",
+        "max_length": 1024
+      }
+    ]
+  }
+}
