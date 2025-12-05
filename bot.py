@@ -1020,7 +1020,7 @@ async def on_ready():
         view = FormButton(form_config, form_config['channel_id'])
         bot.add_view(view)
     
-    await bot.change_presence(activity=discord.Game(name="!help | Support 24/7"))
+    await bot.change_presence(activity=discord.Game(name="Renju RC V.11 | Formulaire RC by Slender____"))
     print("✅ Tous les systèmes chargés !")
 
 @bot.command(name='help')
